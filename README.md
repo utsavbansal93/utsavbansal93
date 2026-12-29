@@ -1,16 +1,14 @@
-## Hi there 👋
+I'm a product manager who builds. I have spent eight years on consumer products at Paytm, Disney+ Hotstar and Stashfin, and today I run product and tech for a digital lending company while building my own tools with Claude Code.
 
-<!--
-**utsavbansal93/utsavbansal93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Anyone can build an app now, so I spend most of my time on what is worth building and what to leave out.
 
-Here are some ideas to get you started:
+**Worth a look**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [tooldb](https://github.com/utsavbansal93/tooldb): an MCP server that helps AI agents find developer tools, and remembers which ones worked
+- [audio-max-water](https://github.com/utsavbansal93/audio-max-water): turns a book into a full-cast audiobook, with [samples to listen to](https://github.com/utsavbansal93/audio-max-water/tree/main/examples)
+- [jarvees-bh-ai](https://github.com/utsavbansal93/jarvees-bh-ai): a task assistant you talk to in plain English
+- [Silent-Film-Restoration](https://github.com/utsavbansal93/Silent-Film-Restoration): cleaning up what survives of Lanka Dahan (1917), a work in progress
+
+**Games**, made solo or with my brother as Fun Cards Ink: [play them on itch.io](https://utsavbansal93.itch.io)
+
+[LinkedIn](https://www.linkedin.com/in/utsavbansal)
